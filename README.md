@@ -1,0 +1,1 @@
+# beacon-app.vercel.app
